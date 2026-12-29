@@ -172,7 +172,7 @@ msgid "Caid + Reader + Protocol + Server + ECM Time"
 msgstr "Caid + Reader + Protokoll + Server + ECM-Zeit"
 
 msgid "Cancel"
-msgstr "Stornieren"
+msgstr "Abbrechen"
 
 msgid "Cannot create version file: {}"
 msgstr "Versionsdatei kann nicht erstellt werden: {}"
@@ -520,7 +520,7 @@ msgid "Evergreen"
 msgstr "Immergrün"
 
 msgid "Exit"
-msgstr "Ausfahrt"
+msgstr "Beenden"
 
 msgid "Export Custom1 color values to /etc/enigma2/aglare as <name>_custum1_color.json."
 msgstr "Exportieren Sie benutzerdefinierte1 Farbwerte nach /etc/enigma2/aglare als <name>_custum1_color.json."
